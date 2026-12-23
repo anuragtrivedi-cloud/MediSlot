@@ -286,5 +286,5 @@ sequenceDiagram
 ---
 
 <div align="center">
-  <p><i>Created by <b>urayushjain</b></i></p>
+  <p><i>Created by <b>anuragtrivedi</b></i></p>
 </div>
